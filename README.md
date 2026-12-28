@@ -1,11 +1,16 @@
 # 🩺 Diabetes Prediction — Full ML Pipeline
 
+![Diabetes Prediction banner](.github/banner.svg)
+
 [![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)](https://python.org)
 [![Scikit-learn](https://img.shields.io/badge/Scikit--learn-1.3+-orange?logo=scikit-learn)](https://scikit-learn.org)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen)](https://github.com/Arefmtl/Diabetes-Prediction/pulls)
 
-A **standalone, production-ready** machine learning pipeline for binary classification of diabetes using the Pima Indians Diabetes Dataset. Designed to demonstrate rigorous methodology for technical hiring assessments.
+A **standalone** machine learning pipeline for binary classification of diabetes using the Pima Indians Diabetes Dataset. Designed to demonstrate rigorous methodology for technical hiring assessments.
+
+![Diabetes Prediction — illustration](assets/diabetes-hero.webp)
+
+*Illustration: stylised medical imagery and a classification chart — not real data or a real plot.*
 
 ---
 
@@ -13,10 +18,14 @@ A **standalone, production-ready** machine learning pipeline for binary classifi
 
 ```
 ┌──────────┐   ┌────────┐   ┌──────────┐   ┌──────────┐   ┌───────────┐
-│  Load    │ → │  EDA   │ → │ SMOTE +  │ → │ 9 + 6    │ → │  Metrics  │
-│  Data    │   │ 6 plots│   │  Scaling │   │ Classifiers│   │ + Viz     │
+│  Load    │ → │  EDA   │ → │ SMOTE +  │ → │ 9 + 5    │ → │  Metrics  │
+│  Data    │   │ 6 plots│   │ Scaling  │   │ Classifiers│   │ + Viz     │
 └──────────┘   └────────┘   └──────────┘   └──────────┘   └───────────┘
 ```
+
+![Pipeline — illustration](assets/diabetes-pipeline.webp)
+
+*Illustration: the pipeline — data → EDA → SMOTE → 14 classifiers → metrics.*
 
 ## ✨ Features
 
@@ -24,10 +33,10 @@ A **standalone, production-ready** machine learning pipeline for binary classifi
 |---------|--------|
 | **Exploratory Data Analysis** | 6 publication‑quality visualisations (distributions, correlations, box‑plots, pair‑plot, missing‑data) |
 | **Class Imbalance Handling** | SMOTE (Synthetic Minority Oversampling) |
-| **15 Classifiers** | 9 individual (LR, KNN, DT, RF, SVM, NB, GBDT, ET, MLP) + 6 ensemble (AdaBoost, Bagging, Soft‑Voting, Stacking ×2) |
+| **14 Classifiers** | 9 individual (LR, KNN, DT, RF, SVM, NB, GBDT, ET, MLP) + 5 ensemble (AdaBoost, Bagging, Soft‑Voting, Stacking ×2) |
 | **Stratified Cross‑Validation** | 5‑fold CV with F1‑score & accuracy |
 | **Evaluation Metrics** | Accuracy, Precision, Recall, **F1‑Score** (primary) |
-| **Confusion Matrices** | Grid of all 15 models |
+| **Confusion Matrices** | Grid of all 14 models |
 | **PCA Visualisation** | 2‑D projection with explained variance |
 | **Feature Importance** | Bar‑plot for tree‑based models |
 | **Comprehensive Logging** | Every step logged with timestamps |
@@ -77,11 +86,16 @@ output/
 ## 📁 Repository Structure
 
 ```
-├── diabetes_prediction.py   ← Main pipeline (standalone, no external deps)
+├── diabetes_prediction.py   ← Main pipeline (standalone, no local toolbox dependency)
 ├── requirements.txt         ← Python dependencies
 ├── Dataset/
 │   └── diabetes.csv         ← Pima Indians Diabetes Dataset
-├── output/                  ← Generated figures & results
+├── .github/
+│   └── banner.svg           ← Repository banner
+├── assets/
+│   ├── diabetes-hero.webp       ← Banner illustration
+│   └── diabetes-pipeline.webp   ← Pipeline illustration
+├── output/                  ← Generated figures & results (created when the pipeline runs)
 │   ├── figures/
 │   └── results.csv
 └── README.md
@@ -98,7 +112,7 @@ output/
 
 ## 📄 License
 
-MIT — Free to use, modify, and distribute.
+No license file is included in this repository yet.
 
 ---
 
